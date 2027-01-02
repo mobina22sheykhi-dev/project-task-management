@@ -1,0 +1,28 @@
+.Div-management{
+    border:  solid 1px;
+    width: 350px;
+    height: 490px;
+    border-radius: 20px;
+margin: auto;
+}
+.Divmembers{
+  border-top: solid 1px;
+margin-top: 80px;
+
+}
+
+.Button{
+    width: 250px;
+    border-radius: 10px;
+    height: 30px;
+    background-color: rgba(206, 255, 239, 0.673);
+  
+}
+.Countent-member{
+    display: flex;
+    flex-direction:column ;
+    gap: 30px;
+}
+.Member-rol{
+ 
+}

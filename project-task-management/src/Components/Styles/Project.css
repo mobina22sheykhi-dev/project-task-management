@@ -1,0 +1,39 @@
+.Divform1{
+    border: solid 4px rgb(199, 199, 199);
+    width: 390px;
+    margin: auto;
+    height: 450px;
+    border-radius: 20px;
+}
+
+.Divform2{
+  border-style: solid rgb(234, 230, 230);
+width: 330px;
+height: 400px;
+margin: auto;
+border-radius: 20px;
+margin-top: 23px;
+background-color: rgba(194, 252, 217, 0.701);
+}
+
+.Formproject{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    
+    gap: 40px;
+}
+.button-project{
+    background-color: rgba(179, 249, 237, 0.719);
+    border-radius: 5px;
+    width: 90px;
+    padding: 10px;
+    border-color:  rgba(63, 105, 173, 0.732);
+    border-style: double;
+
+}
+.fontproject{
+    font-weight: bold;
+    font-size: medium;
+}
